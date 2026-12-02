@@ -25,14 +25,14 @@
       <td>⚡️ Fast <b>mysqljs/mysql</b> compatible <b>MySQL</b> driver for <b>Node.js</b>.</td>
     </tr>
     <tr>
-      <td><a href="https://github.com/mysqljs/named-placeholders/pulls?q=is:merged+author:wellwelwel">named-placeholders</a></td>
-      <td><a href="https://www.npmjs.com/package/named-placeholders"><img src="https://img.shields.io/npm/dm/named-placeholders.svg?style=flat-square&color=6d3ffc&label=&logo=npm&logoColor=white" alt="Downloads"></a></td>
-      <td>🐬 PDO-style SQL named placeholders to unnamed compiler.</td>
-    </tr>
-    <tr>
       <td><a href="https://github.com/wellwelwel/lru.min/pulls?q=is:merged+author:wellwelwel">lru.min</a></td>
       <td><a href="https://www.npmjs.com/package/lru.min"><img src="https://img.shields.io/npm/dm/lru.min.svg?style=flat-square&color=6d3ffc&label=&logo=npm&logoColor=white" alt="Downloads"></a></td>
       <td>🔥 An extremely fast and efficient <b>LRU</b> <i>in-memory</i> cache for <b>JavaScript</b>.</td>
+    </tr>
+    <tr>
+      <td><a href="https://github.com/mysqljs/named-placeholders/pulls?q=is:merged+author:wellwelwel">named-placeholders</a></td>
+      <td><a href="https://www.npmjs.com/package/named-placeholders"><img src="https://img.shields.io/npm/dm/named-placeholders.svg?style=flat-square&color=6d3ffc&label=&logo=npm&logoColor=white" alt="Downloads"></a></td>
+      <td>🐬 PDO-style SQL named placeholders to unnamed compiler.</td>
     </tr>
     <tr>
       <td><a href="https://github.com/mysqljs/aws-ssl-profiles/pulls?q=is:merged+author:wellwelwel">AWS SSL Profiles</a></td>
